@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>для моей течной омежки</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Блок 1: старт -->
+<div class="card" id="block1">
+    <img src="text-bg.jpg" class="text-bg" alt="text-bg">
+    <div class="text-block">
+        <p class="main-text">Арс Тусибайн, я Ози Тусейбан хочу предложить тебе стать моим валентином!💌💗✨</p>
+        <p class="sub-text">жаным, ты согласен?</p>
+    </div>
+    <div class="buttons">
+        <button id="yes" class="yes">да ок, ок да</button>
+        <button id="no" class="no">нет дурак 🙄</button>
+    </div>
+</div>
+
+<!-- Блок 2: нет -->
+<div class="card" id="blockNo">
+    <p class="no-text">ты ахуел чтоли, быстро назад..тц 🙄🏴</p>
+    <img src="meme.jpg" class="meme-img" alt="meme">
+</div>
+
+<!-- Блок 3: сердце с волной -->
+<div class="card" id="blockHeart">
+    <svg viewBox="0 0 100 100" class="heart-svg">
+        <path d="M50 85 C20 65, 10 45, 25 30 C35 20, 50 30, 50 40 C50 30, 65 20, 75 30 C90 45, 80 65, 50 85Z"
+              stroke="#e60026" stroke-width="2" fill="#e60026"/>
+        <defs>
+            <clipPath id="heartClip">
+                <path d="M50 85 C20 65, 10 45, 25 30 C35 20, 50 30, 50 40 C50 30, 65 20, 75 30 C90 45, 80 65, 50 85Z"/>
+            </clipPath>
+        </defs>
+        <rect id="wave" x="0" y="100" width="100" height="100" fill="#ff4d6d" clip-path="url(#heartClip)"/>
+    </svg>
+</div>
+
+<!-- Блок 4: точно точно -->
+<div class="card" id="blockFinal">
+    <div id="message-container"></div>
+    <div class="confession-container">
+        <p class="confession-text part1">жаным, сегодня 14 февраля, и я хочу искринне признаться тебе в своих чувствах. Арс Тусибайн, я тебя безумно люблю. ты мое солнышко, мой хитрый лисенок, моя драгоценность, мой самостоятельный бизнесмен. моя душа и жизнь.</p>
+        <p class="confession-text part2">в этот день я хочу официально спросить: хочешь ли ты быть моим валентином, моим любимым человеком, моим другом, моим всем?</p>
+        <p class="confession-text part3">ps. думал, что не буду плакать, но я так тебя люблю, что слезы сами текут.</p>
+    </div>
+    <p class="final-text">будешь моим валентином..точно, точно?</p>
+    <button id="finalBtn">точно!</button>
+</div>
+
+<div class="card" id="blockEnd">
+    <canvas id="confettiCanvas"></canvas>
+    <img src="new-meme.jpg" alt="final meme" class="final-meme">
+    <p>так и знал, невозможно отказать такому шихуенному партнеру как я😏🫦</p>
+</div>
+
+
+<audio id="loveAudio" src="love.mp3"></audio>
+<audio id="finalAudio" src="final.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>

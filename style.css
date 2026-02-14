@@ -1,0 +1,107 @@
+body {
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background-image:url("background.jpg");
+    background-size:cover;
+    background-position:center;
+    font-family: sans-serif;
+    position:relative;
+}
+
+.card {
+    display:none;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    width: 680px;
+    height: 520px;
+    background:floralwhite;
+    border-radius:18px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+    flex-direction: column;
+}
+
+.text-bg { width:100%; height:65%; margin-bottom:10px; border-radius:10px; }
+.text-block .main-text { font-weight:bold; color:black; font-size:19px; }
+.text-block .sub-text { color:#8B0000; font-size:15px; margin-top:6px; }
+
+.buttons { margin-top:5px; }
+button { padding:10px 22px; margin:6px; border:none; border-radius:25px; cursor:pointer; font-size:16px; }
+button.yes { background:#e8d8ff; }
+button.no { background:#4a0072; color:white; }
+
+#blockNo { width:500px; height:600px; display:flex; flex-direction:column; background:white; padding:10px; }
+.no-text { font-weight:bold; margin:0 0 10px 0; text-align:center; }
+.meme-img { flex-grow:1; width:100%; object-fit:contain; }
+
+#blockHeart { background:transparent; box-shadow:none; padding:0; width:400%; height:400vh; display:flex; justify-content:center; align-items:center; }
+.heart-svg { width:500px; height:250px; }
+
+#blockFinal {
+    display:none;
+    flex-direction:column;
+    align-items:center;
+    justify-content:flex-start;
+    width:450px;
+    min-height:350px;
+    padding:20px;
+    background:#fff;
+    border-radius:15px;
+    text-align:center;
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%, -50%);
+    z-index:100;
+}
+
+#message-container { width:100%; height:30px; margin-bottom:15px; position:relative; }
+#message-container p { position:absolute; top:0; left:50%; transform:translateX(-50%); font-weight:bold; color:#ff4444; opacity:0; transition:opacity 0.5s; }
+
+.confession-container { width:100%; margin-bottom:20px; }
+.confession-text { opacity:0; margin-bottom:15px; font-weight:bold; transition:opacity 0.8s; }
+
+#finalBtn { background:#d8b3ff; padding:10px 20px; border:none; border-radius:5px; cursor:pointer; margin-top:10px; }
+#blockEnd {
+    display:none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 500px;       /* ширина блока */
+    max-height: 400px;  /* высота блока */
+    padding: 15px;
+    background: #fff;
+    border-radius: 15px;
+    text-align: center;
+    position: fixed;
+    overflow: hidden;   /* чтобы картинка не вылазила */
+}
+
+#blockEnd .final-meme {
+    width: 100%;        /* вписываем по ширине блока */
+    height: auto;       /* сохраняем пропорции */
+    max-height: 70%;    /* максимум 70% блока по высоте */
+    object-fit: contain; /* картинка вмещается в блок */
+    margin-bottom: 10px; /* отступ до текста */
+}
+
+#blockEnd p {
+    margin: 0;
+    font-weight: bold;
+}
+
+
+#confettiCanvas {
+    position:fixed;
+    top:0; left:0;
+    width:100%; height:100%;
+    pointer-events:none;
+    display:none;
+    z-index:999;
+}
